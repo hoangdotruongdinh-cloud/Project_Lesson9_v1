@@ -27,7 +27,7 @@
     },
 
     /* Types */
-    "types": ["chrome", "vitest/globals", "@testing-library/jest-dom"]
+    "types": ["chrome", "vitest/globals", "@testing-library/jest-dom", "node"]
   },
   "include": ["src", "tests"],
   "exclude": ["node_modules", "dist"]

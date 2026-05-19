@@ -4,7 +4,7 @@ import { vi } from 'vitest';
 // Mock Chrome APIs
 const mockStorage: Record<string, unknown> = {};
 
-global.chrome = {
+(global as any).chrome = {
   storage: {
     local: {
       get: vi.fn((key: string) => {
